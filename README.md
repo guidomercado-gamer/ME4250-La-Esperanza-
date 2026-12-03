@@ -1,6 +1,7 @@
 # ME4250-Pepe el pollo
 Proyecto de Mini Robot Auto-Balancín realizado en el departamento de ingeniería mecánica de la universidad de chile
-![Uploading image.png…]()
+<img width="236" height="420" alt="image" src="https://github.com/user-attachments/assets/5a7d7c1a-9daa-42da-8259-f2c0c0014c73" />
+
 
 
 
