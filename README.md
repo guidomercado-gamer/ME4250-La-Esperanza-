@@ -17,5 +17,11 @@ Proyecto de Mini Robot Auto-Balancín realizado en el departamento de ingenierí
 
 ---
 
-## Descripción del Proyecto
-
+## Descripción del Proyecto y objetivos
+El presente proyecto tiene el objetivo de crear un robot-balancín, para ello se buscan cumplir una serie de objetivos:
+objetivos general: 
+*  Realizar un robot balancin que consiga equilibrarse
+objetivos específicos: 
+* Crear modelo CAD que logre incorporar todos los componentes y logre el balanceo
+* Generar las conexiones que permitan una buena alimentación y ejecución de los componentes
+* crear código con sistema PID para lograr el balanceo
