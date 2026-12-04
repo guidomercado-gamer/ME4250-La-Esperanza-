@@ -16,7 +16,7 @@ Proyecto de Mini Robot Auto-Balancín realizado en el departamento de ingenierí
 * **Facultad:** Facultad de Ciencias Físicas y Matemáticas (FCFM)  
 * **Departamento:** Departamento de Ingeniería Mecánica (DIMEC)
 * **Laboratorio:** LEMUR (Laboratorio de Mecatrónica y Robótica)
-* **Asignatura:** ME4250 Mecatrónica (Semestre 2025-2)
+* **Asignatura:** ME4250 Mecatrónica (Semestre 2026-2)
 
 ---
 
