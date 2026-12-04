@@ -1,4 +1,5 @@
-// motor  A
+//Iterado con IA (claude)
+// motor  A 
 const int ENA_IZQ = 5; 
 const int IN1_IZQ = 7;
 const int IN2_IZQ = 6;
